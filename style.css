@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  min-height: 100vh;
+  background-color: #3b3f45;  
+}
+
+.wrapper {
+    width: 800px;
+    margin: 90px auto;
+    border: 3px solid #ffffff;
+    box-sizing: border-box;
+}
+
+h1, p, ul, input {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 793px;
+  max-width: 793px;
+  
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  background-color: #4a4f56;
+  width: 793px;
+  height: 82px;
+}
+
+header > h1 {
+  font-size: 24px;
+  color: #ff8984;
+}
+
+header > h1 + p {
+  font-size: 16px;
+  color: #ff8984;
+}
+
+section[class="container"] {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0 45px 0;
+  background-color: #3b3f45; 
+}
+
+.shopping-list li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 534px;
+  height: 45px;
+  min-height: 45px;
+  list-style: none;
+  box-sizing: border-box;
+  background-color: #88839e;
+  color: #fff;
+  padding-left: 12px;
+  transition: all 0.1s ease-in;
+}
+
+.shopping-list li * {
+  cursor: inherit;
+}
+
+input[type="checkbox"] {
+  accent-color: #ffffff;
+}
+
+.shopping-list li:nth-child(2n) {
+  background-color: #76708f;
+}
+
+.shopping-list li:hover {
+  background-color: #625e77;
+  border-top: 3px solid;
+  border-bottom: 3px solid;
+  border-color: #ffffff;
+}
+
+input[type="checkbox"]:checked + label {
+  text-decoration: line-through;
+  color: #9b96ac;
+}
+
+.shopping-list li:active {
+  background-color: #ff0000;
+}
+
+label {
+  font-size: 18px;;
+}
+
+label > span {
+  font-size: 11px;
+  position: relative;
+  top: -2px;
+}
+
+label > span::before {
+  content: "(";
+}
+
+label > span::after {
+  content: ")";
+}
+
+footer {
+  background-color: #3b3f45;
+  padding-bottom: 45px;  
+}
+
+footer > p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 534px;
+  height: 45px;
+  margin: 0 auto;
+  background-color: #4a4f56;
+  font-size: 18px;
+  color: #ff8984;
+}
